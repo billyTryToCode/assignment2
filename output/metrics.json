@@ -1,0 +1,16 @@
+{
+  "ate_mean_m": 16.909704936476263,
+  "ate_rmse_m": 20.8161018550177,
+  "ate_std_m": 12.139685967922787,
+  "completeness_pct": 15.703324808184144,
+  "delta_m": 10.0,
+  "gt_poses": 1955,
+  "matched_poses": 307,
+  "rpe_rot_drift_deg_per_100m": 90.83291778302141,
+  "rpe_rot_mean_deg": 9.083291778302142,
+  "rpe_rot_rmse_deg": 24.096500592094927,
+  "rpe_trans_drift_m_per_m": 2.3553747995493,
+  "rpe_trans_mean_m": 23.553747995492998,
+  "rpe_trans_rmse_m": 54.95896670395447,
+  "t_max_diff_s": 0.1
+}
